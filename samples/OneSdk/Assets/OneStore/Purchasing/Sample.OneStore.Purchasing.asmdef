@@ -1,0 +1,20 @@
+{
+    "name": "Sample.OneStore.Purchasing",
+    "rootNamespace": "Sample.OneStore.Purchasing",
+    "references": [
+        "OneStoreCorp.Sdk",
+        "OneStoreCorp.Sdk.Purchase.OneStore",
+        "OneStoreCorp.Sdk.Purchase.GooglePlay",
+        "OneStoreCorp.Sdk.Purchase.AppStore",
+        "OneStore.Generated"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

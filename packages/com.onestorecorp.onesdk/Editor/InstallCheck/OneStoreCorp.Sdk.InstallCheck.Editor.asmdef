@@ -1,0 +1,22 @@
+{
+    "name": "OneStoreCorp.Sdk.InstallCheck.Editor",
+    "rootNamespace": "OneStoreCorp.Sdk.Editor",
+    "references": [],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.onestorecorp.onesdk.unityiap",
+            "expression": "0.0.0",
+            "define": "ONESDK_PRODUCT_CONFLICT"
+        }
+    ],
+    "noEngineReferences": false
+}

@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7035d30ef63c4eb195209cbbb67ea52, type: 3}
+  m_Name: Night
+  m_EditorClassIdentifier: Sample.Game::Sample.Game.Runner.BiomePalette
+  label: Night
+  sky: {r: 0.09, g: 0.12, b: 0.25, a: 1}
+  clouds: {r: 0.3, g: 0.34, b: 0.5, a: 0.75}
+  nightness: 1
+  peaks: {r: 0.19, g: 0.23, b: 0.39, a: 1}
+  farHills: {r: 0.15, g: 0.19, b: 0.33, a: 1}
+  nearHills: {r: 0.11, g: 0.15, b: 0.27, a: 1}
+  ground: {r: 0.05, g: 0.07, b: 0.15, a: 1}
+  groundEdge: {r: 0.16, g: 0.2, b: 0.32, a: 1}
+  props: {r: 0.08, g: 0.11, b: 0.21, a: 1}
+  propSprites:
+  - {fileID: 21300000, guid: f0a56de0c074347919f1922308c43434, type: 3}
+  - {fileID: 21300000, guid: b61702aacb52343b2a010e4c6fb2e617, type: 3}
+  - {fileID: 21300000, guid: 7255d3525f8044b78997cfbdeebfe0c5, type: 3}
+  - {fileID: 21300000, guid: 5f254447656274ab9ad6b233172d6c62, type: 3}
+  propScale: 1.9

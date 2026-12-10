@@ -1,0 +1,20 @@
+{
+  "name": "com.onestorecorp.onesdk.unityiap",
+  "version": "1.0.0",
+  "displayName": "ONE SDK for Unity IAP",
+  "description": "A separate product from the ONE SDK package (com.onestorecorp.onesdk): install one of the two, never both. ONE store as a Unity IAP 5.x custom store. Self-contained: it carries its own ONE SDK bridge, settings pages and Android build steps. Adds the standard Unity IAP flow, the ONE store extensions, the Unity IAP catalog sync and the In-App Purchasing settings page. The assemblies compile only when com.unity.purchasing 5.4+ is installed.",
+  "unity": "2022.3",
+  "keywords": ["onesdk", "onestore", "iap", "purchasing", "billing", "unity iap"],
+  "author": { "name": "One store Co., Ltd.", "url": "https://dev.onestore.net" },
+  "license": "Apache-2.0",
+  "dependencies": {
+    "com.unity.purchasing": "5.4.0"
+  },
+  "samples": [
+    {
+      "displayName": "ONE store IAP Sample",
+      "description": "Minimal sample that performs ONE store purchases with the standard Unity IAP flow",
+      "path": "Samples~/UnityIapSample"
+    }
+  ]
+}

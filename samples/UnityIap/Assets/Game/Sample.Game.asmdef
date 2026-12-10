@@ -1,0 +1,21 @@
+{
+    "name": "Sample.Game",
+    "rootNamespace": "Sample.Game",
+    "references": [
+        "Unity.InputSystem",
+        "Unity.TextMeshPro",
+        "UnityEngine.UI",
+        "Sample.OneStore.Purchasing",
+        "Sample.OneStore.Licensing",
+        "OneStore.Generated"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,41 @@
+# Unity (the sample projects are under samples/<name>/)
+/samples/*/[Ll]ibrary/
+/samples/*/[Tt]emp/
+/samples/*/[Oo]bj/
+/samples/*/[Bb]uild/
+/samples/*/[Bb]uilds/
+/samples/*/[Ll]ogs/
+/samples/*/[Uu]ser[Ss]ettings/
+/samples/*/.utmp/
+/samples/*/[Mm]emoryCaptures/
+/samples/*/[Rr]ecordings/
+/samples/*/Assets/InitTestScene*.unity
+/samples/*/Assets/InitTestScene*.unity.meta
+/samples/*/mono_crash.*.json
+/samples/*/*.log
+
+# IDE
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.vs/
+.idea/
+.vscode/
+.DS_Store
+
+# Signing keys and credentials — never commit them
+*.jks
+*.keystore
+keystore.properties
+onesdk-demo-release.properties
+local.properties

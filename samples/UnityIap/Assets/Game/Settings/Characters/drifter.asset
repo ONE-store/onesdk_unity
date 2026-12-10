@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc49a1564895747158400d75fe0d13bc, type: 3}
+  m_Name: drifter
+  m_EditorClassIdentifier: Sample.Game::Sample.Game.Runner.CharacterDefinition
+  id: drifter
+  displayName: 34
+  runFrames:
+  - {fileID: 21300000, guid: 2ee2028998f5c4898b0cdd949af367e1, type: 3}
+  - {fileID: 21300000, guid: fe8f2ec1f78054952881dfd52de8c130, type: 3}
+  idleFrames:
+  - {fileID: 21300000, guid: a63f882260a3244febb035b9eacaaaeb, type: 3}
+  - {fileID: 21300000, guid: 89669c83d7d7543d3818b7f1eb6a063e, type: 3}
+  jumpSprite: {fileID: 21300000, guid: 380db9323fb6340a5acafd20a0b147dc, type: 3}
+  fallSprite: {fileID: 21300000, guid: 380db9323fb6340a5acafd20a0b147dc, type: 3}
+  tint: {r: 0.66, g: 0.8, b: 1, a: 1}
+  abilities: 0000000001000000

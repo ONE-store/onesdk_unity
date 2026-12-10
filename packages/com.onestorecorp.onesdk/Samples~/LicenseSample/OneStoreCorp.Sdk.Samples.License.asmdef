@@ -1,0 +1,26 @@
+{
+    "name": "OneStoreCorp.Sdk.Samples.License",
+    "rootNamespace": "OneStoreCorp.Sdk.Samples.License",
+    "references": [
+        "OneStoreCorp.Sdk",
+        "OneStoreCorp.Sdk.Purchase.OneStore"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "!ONESDK_STORE_GOOGLEPLAY",
+        "!ONESDK_PRODUCT_CONFLICT"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.onestorecorp.onesdk.unityiap",
+            "expression": "0.0.0",
+            "define": "ONESDK_PRODUCT_CONFLICT"
+        }
+    ],
+    "noEngineReferences": false
+}

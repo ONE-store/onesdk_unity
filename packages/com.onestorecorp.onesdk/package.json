@@ -1,0 +1,18 @@
+{
+  "name": "com.onestorecorp.onesdk",
+  "version": "1.0.0",
+  "displayName": "ONE SDK",
+  "description": "ONE SDK for Unity, built on the ONE SDK Android library (com.onestorecorp.onesdk:onesdk) and, on iOS, the onesdk-ios Swift package: In-App Purchasing on ONE store, Google Play and iOS (App Store) through one API, OneSdk.Purchase, without Unity IAP, and the ONE store App License Checker in one package. Each Android build is for one store; an iOS build buys on the App Store. Modules are switched on and off in Project Settings > ONE store. The Unity IAP custom store is the separate product com.onestorecorp.onesdk.unityiap; install one of the two, never both.",
+  "unity": "2022.3",
+  "keywords": ["onesdk", "onestore", "iap", "purchasing", "billing", "license", "alc"],
+  "author": { "name": "One store Co., Ltd.", "url": "https://dev.onestore.net" },
+  "license": "Apache-2.0",
+  "dependencies": {},
+  "samples": [
+    {
+      "displayName": "ONE store License Check Sample",
+      "description": "Queries the app license and handles licensed / not licensed / error results. Switch the App License Checker module on in Project Settings first; it is off by default.",
+      "path": "Samples~/LicenseSample"
+    }
+  ]
+}

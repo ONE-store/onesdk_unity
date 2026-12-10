@@ -1,0 +1,23 @@
+{
+    "name": "Sample.Game.Editor",
+    "rootNamespace": "Sample.Game.Editor",
+    "references": [
+        "Sample.Game",
+        "Unity.InputSystem",
+        "Unity.TextMeshPro",
+        "UnityEngine.UI",
+        "Sample.OneStore.Purchasing",
+        "Sample.OneStore.Licensing"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

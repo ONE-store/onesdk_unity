@@ -1,0 +1,28 @@
+{
+    "name": "Sample.Game.PlayTests",
+    "references": [
+        "Sample.Game",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner",
+        "Unity.InputSystem",
+        "Unity.InputSystem.TestFramework",
+        "Unity.TextMeshPro",
+        "UnityEngine.UI",
+        "UnityEngine.ImageConversionModule",
+        "OneStore.Generated",
+        "Sample.OneStore.Purchasing",
+        "Sample.OneStore.Licensing",
+        "Unity.Purchasing",
+        "OneStoreCorp.Sdk.Purchase.UnityIap",
+        "OneStoreCorp.Sdk.UnityIap.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ]
+}

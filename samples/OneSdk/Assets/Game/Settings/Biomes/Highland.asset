@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7035d30ef63c4eb195209cbbb67ea52, type: 3}
+  m_Name: Highland
+  m_EditorClassIdentifier: Sample.Game::Sample.Game.Runner.BiomePalette
+  label: Highland
+  sky: {r: 0.73, g: 0.81, b: 0.89, a: 1}
+  clouds: {r: 0.95, g: 0.97, b: 1, a: 0.95}
+  nightness: 0
+  peaks: {r: 0.89, g: 0.93, b: 0.98, a: 1}
+  farHills: {r: 0.66, g: 0.71, b: 0.81, a: 1}
+  nearHills: {r: 0.51, g: 0.57, b: 0.68, a: 1}
+  ground: {r: 0.26, g: 0.29, b: 0.37, a: 1}
+  groundEdge: {r: 0.46, g: 0.5, b: 0.59, a: 1}
+  props: {r: 0.6, g: 0.65, b: 0.76, a: 1}
+  propSprites:
+  - {fileID: 21300000, guid: fe4877f5d20b345f1b1672ed9c243a4f, type: 3}
+  - {fileID: 21300000, guid: cd1f5b9a0dd2a478984204a1609a1085, type: 3}
+  - {fileID: 21300000, guid: d2815ed0fc4414958a5816137efe647c, type: 3}
+  propScale: 2.4

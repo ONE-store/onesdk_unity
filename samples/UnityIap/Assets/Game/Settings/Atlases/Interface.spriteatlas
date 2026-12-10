@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Interface
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 4
+      m_BuildTarget: DefaultTexturePlatform
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: -1
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 0
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 2800000, guid: 5fd097b8450b6415f9a320839ef9677a, type: 3}
+    - {fileID: 2800000, guid: 65a1b78a202c44048b40615489e5bdab, type: 3}
+    - {fileID: 2800000, guid: 84c0dc7eec7534263b72e2da1b2b1e4a, type: 3}
+    - {fileID: 2800000, guid: e29687cfd44ba4ddd937ba223fbdff8b, type: 3}
+    - {fileID: 2800000, guid: 84c57736a90024514bfdd05676cd0c75, type: 3}
+    - {fileID: 2800000, guid: ada6260d42e5c4836a993075c3714c1c, type: 3}
+    - {fileID: 2800000, guid: 493aacdff4e9d43fabc3e1b79b0510c2, type: 3}
+    - {fileID: 2800000, guid: de748965f1b174bf69ca925a7c549f8e, type: 3}
+    - {fileID: 2800000, guid: 188e1156628404c87866ad0ed9df2105, type: 3}
+    - {fileID: 2800000, guid: 83f9214279e944687b9268351db50f7f, type: 3}
+    - {fileID: 2800000, guid: 8dc6323225d844be69dd56c02bd48cd0, type: 3}
+    - {fileID: 2800000, guid: 641999e2e3690492190a18ef75858d53, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys:
+    - 8dc6323225d844be69dd56c02bd48cd0: 21300000
+    - 83f9214279e944687b9268351db50f7f: 21300000
+    - 641999e2e3690492190a18ef75858d53: 21300000
+    - de748965f1b174bf69ca925a7c549f8e: 21300000
+    - 84c57736a90024514bfdd05676cd0c75: 21300000
+    - 188e1156628404c87866ad0ed9df2105: 21300000
+    - 5fd097b8450b6415f9a320839ef9677a: 21300000
+    - 65a1b78a202c44048b40615489e5bdab: 21300000
+    - ada6260d42e5c4836a993075c3714c1c: 21300000
+    - 84c0dc7eec7534263b72e2da1b2b1e4a: 21300000
+    - e29687cfd44ba4ddd937ba223fbdff8b: 21300000
+    - 493aacdff4e9d43fabc3e1b79b0510c2: 21300000
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 8dc6323225d844be69dd56c02bd48cd0, type: 3}
+  - {fileID: 21300000, guid: 83f9214279e944687b9268351db50f7f, type: 3}
+  - {fileID: 21300000, guid: 641999e2e3690492190a18ef75858d53, type: 3}
+  - {fileID: 21300000, guid: de748965f1b174bf69ca925a7c549f8e, type: 3}
+  - {fileID: 21300000, guid: 84c57736a90024514bfdd05676cd0c75, type: 3}
+  - {fileID: 21300000, guid: 188e1156628404c87866ad0ed9df2105, type: 3}
+  - {fileID: 21300000, guid: 5fd097b8450b6415f9a320839ef9677a, type: 3}
+  - {fileID: 21300000, guid: 65a1b78a202c44048b40615489e5bdab, type: 3}
+  - {fileID: 21300000, guid: ada6260d42e5c4836a993075c3714c1c, type: 3}
+  - {fileID: 21300000, guid: 84c0dc7eec7534263b72e2da1b2b1e4a, type: 3}
+  - {fileID: 21300000, guid: e29687cfd44ba4ddd937ba223fbdff8b, type: 3}
+  - {fileID: 21300000, guid: 493aacdff4e9d43fabc3e1b79b0510c2, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - button_rectangle_flat
+  - slide_horizontal_grey
+  - star
+  - icon_checkmark
+  - button_round_flat
+  - slide_hangle
+  - button_rectangle_flat
+  - divider
+  - button_square_flat
+  - button_rectangle_flat
+  - button_rectangle_flat
+  - check_square_grey
+  m_RenderDataMap: {}
+  m_Tag: Interface
+  m_IsVariant: 0
+  m_Guid: b674b18c3a2e469d875c210b1aca2f23

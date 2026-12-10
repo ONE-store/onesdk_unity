@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba76245873262478bb0f3229fd9d1d2b, type: 3}
+  m_Name: DifficultyCurve
+  m_EditorClassIdentifier: Sample.Game::Sample.Game.Runner.DifficultyCurve
+  stages:
+  - startDistance: 0
+    speedMultiplier: 1
+    minTier: 0
+    maxTier: 0
+  - startDistance: 200
+    speedMultiplier: 1.2
+    minTier: 0
+    maxTier: 1
+  - startDistance: 500
+    speedMultiplier: 1.4
+    minTier: 1
+    maxTier: 2
+  - startDistance: 1000
+    speedMultiplier: 1.6
+    minTier: 2
+    maxTier: 3
+  speedBlendTime: 2.5

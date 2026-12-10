@@ -1,0 +1,208 @@
+{
+  "identifier": "9F3C2C4E-5C2A-4B7E-9C1D-0A1B2C3D4E5F",
+  "nonRenewingSubscriptions": [],
+  "products": [
+    {
+      "displayPrice": "1200",
+      "familyShareable": false,
+      "internalID": "6F1A2B3C-0001-4000-8000-000000000001",
+      "localizations": [
+        {
+          "description": "소모성 ₩1,200",
+          "displayName": "코인 한 줌",
+          "locale": "ko"
+        }
+      ],
+      "productID": "coin_pack_starter_unity",
+      "referenceName": "코인 한 줌",
+      "type": "Consumable"
+    },
+    {
+      "displayPrice": "3300",
+      "familyShareable": false,
+      "internalID": "6F1A2B3C-0002-4000-8000-000000000002",
+      "localizations": [
+        {
+          "description": "소모성 ₩3,300",
+          "displayName": "코인 주머니",
+          "locale": "ko"
+        }
+      ],
+      "productID": "coin_pack_small_unity",
+      "referenceName": "코인 주머니",
+      "type": "Consumable"
+    },
+    {
+      "displayPrice": "5500",
+      "familyShareable": false,
+      "internalID": "6F1A2B3C-0003-4000-8000-000000000003",
+      "localizations": [
+        {
+          "description": "소모성 ₩5,500",
+          "displayName": "코인 상자",
+          "locale": "ko"
+        }
+      ],
+      "productID": "coin_pack_medium_unity",
+      "referenceName": "코인 상자",
+      "type": "Consumable"
+    },
+    {
+      "displayPrice": "11000",
+      "familyShareable": false,
+      "internalID": "6F1A2B3C-0004-4000-8000-000000000004",
+      "localizations": [
+        {
+          "description": "소모성 ₩11,000",
+          "displayName": "코인 금고",
+          "locale": "ko"
+        }
+      ],
+      "productID": "coin_pack_large_unity",
+      "referenceName": "코인 금고",
+      "type": "Consumable"
+    },
+    {
+      "displayPrice": "22000",
+      "familyShareable": false,
+      "internalID": "6F1A2B3C-0005-4000-8000-000000000005",
+      "localizations": [
+        {
+          "description": "소모성 ₩22,000",
+          "displayName": "코인 수레",
+          "locale": "ko"
+        }
+      ],
+      "productID": "coin_pack_mega_unity",
+      "referenceName": "코인 수레",
+      "type": "Consumable"
+    }
+  ],
+  "settings": {
+    "_askToBuyEnabled": false,
+    "_billingIssuesEnabled": false,
+    "_disableDialogs": false,
+    "_failTransactionsEnabled": false,
+    "_locale": "ko_KR",
+    "_storefront": "KOR",
+    "_storeKitErrors": []
+  },
+  "subscriptionGroups": [
+    {
+      "id": "6F1A2B3C-1000-4000-8000-000000000101",
+      "localizations": [],
+      "name": "올패스",
+      "subscriptions": [
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "9900",
+          "familyShareable": false,
+          "groupNumber": 1,
+          "internalID": "6F1A2B3C-0101-4000-8000-000000000101",
+          "introductoryOffer": null,
+          "localizations": [
+            {
+              "description": "자동 갱신 구독 · 매월 ₩9,900",
+              "displayName": "올패스",
+              "locale": "ko"
+            }
+          ],
+          "productID": "sub_char_allpass_unity",
+          "recurringSubscriptionPeriod": "P1M",
+          "referenceName": "올패스",
+          "subscriptionGroupID": "6F1A2B3C-1000-4000-8000-000000000101",
+          "type": "RecurringSubscription"
+        }
+      ]
+    },
+    {
+      "id": "6F1A2B3C-1000-4000-8000-000000000102",
+      "localizations": [],
+      "name": "Warden 이용권",
+      "subscriptions": [
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "4900",
+          "familyShareable": false,
+          "groupNumber": 1,
+          "internalID": "6F1A2B3C-0102-4000-8000-000000000102",
+          "introductoryOffer": null,
+          "localizations": [
+            {
+              "description": "자동 갱신 구독 · 매월 ₩4,900",
+              "displayName": "Warden 이용권",
+              "locale": "ko"
+            }
+          ],
+          "productID": "sub_char_warden_unity",
+          "recurringSubscriptionPeriod": "P1M",
+          "referenceName": "Warden 이용권",
+          "subscriptionGroupID": "6F1A2B3C-1000-4000-8000-000000000102",
+          "type": "RecurringSubscription"
+        }
+      ]
+    },
+    {
+      "id": "6F1A2B3C-1000-4000-8000-000000000103",
+      "localizations": [],
+      "name": "Drifter 이용권",
+      "subscriptions": [
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "4900",
+          "familyShareable": false,
+          "groupNumber": 1,
+          "internalID": "6F1A2B3C-0103-4000-8000-000000000103",
+          "introductoryOffer": null,
+          "localizations": [
+            {
+              "description": "자동 갱신 구독 · 매월 ₩4,900",
+              "displayName": "Drifter 이용권",
+              "locale": "ko"
+            }
+          ],
+          "productID": "sub_char_drifter_unity",
+          "recurringSubscriptionPeriod": "P1M",
+          "referenceName": "Drifter 이용권",
+          "subscriptionGroupID": "6F1A2B3C-1000-4000-8000-000000000103",
+          "type": "RecurringSubscription"
+        }
+      ]
+    },
+    {
+      "id": "6F1A2B3C-1000-4000-8000-000000000104",
+      "localizations": [],
+      "name": "Hopper 이용권",
+      "subscriptions": [
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "3900",
+          "familyShareable": false,
+          "groupNumber": 1,
+          "internalID": "6F1A2B3C-0104-4000-8000-000000000104",
+          "introductoryOffer": null,
+          "localizations": [
+            {
+              "description": "자동 갱신 구독 · 매월 ₩3,900",
+              "displayName": "Hopper 이용권",
+              "locale": "ko"
+            }
+          ],
+          "productID": "sub_char_hopper_unity",
+          "recurringSubscriptionPeriod": "P1M",
+          "referenceName": "Hopper 이용권",
+          "subscriptionGroupID": "6F1A2B3C-1000-4000-8000-000000000104",
+          "type": "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version": {
+    "major": 3,
+    "minor": 0
+  }
+}

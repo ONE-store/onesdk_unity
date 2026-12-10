@@ -1,0 +1,20 @@
+{
+    "name": "Sample.OneStore.Purchasing",
+    "rootNamespace": "Sample.OneStore.Purchasing",
+    "references": [
+        "OneStoreCorp.Sdk.UnityIap.Core",
+        "OneStoreCorp.Sdk.Purchase.UnityIap",
+        "Unity.Purchasing",
+        "Unity.Purchasing.Codeless",
+        "OneStore.Generated"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

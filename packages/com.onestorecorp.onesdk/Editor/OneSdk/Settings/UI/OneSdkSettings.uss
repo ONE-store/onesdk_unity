@@ -1,0 +1,574 @@
+/*
+ * Look of the ONE store settings pages (OneSdkUI). One sheet for both editor themes: text keeps the theme colour,
+ * surfaces use neutral semi-transparent greys, and only status icons and badges carry colour.
+ *
+ * Spacing: page 10/16, between sections 24 + line, title -> description 4, description -> content 12,
+ * between settings 14, control -> description 3. Text 12 px; page title 19, section title 13.
+ */
+
+.os-root {
+    flex-grow: 1;
+}
+
+.os-page__content {
+    padding: 10px 16px 24px 16px;
+}
+
+.os-description {
+    white-space: normal;
+    opacity: 0.78;
+}
+
+/* Page */
+
+.os-page__header {
+    flex-direction: row;
+    align-items: center;
+}
+
+.os-page__title {
+    flex-grow: 1;
+    flex-shrink: 1;
+    font-size: 19px;
+    -unity-font-style: bold;
+    white-space: normal;
+}
+
+.os-page__header-end {
+    flex-direction: row;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.os-page__version {
+    opacity: 0.78;
+}
+
+.os-page__description {
+    margin-top: 4px;
+}
+
+/* Section */
+
+.os-section {
+    margin-top: 24px;
+    padding-top: 12px;
+    /* Like the separator of Unity IAP's settings page: 2px, about #5E5E5E on the dark theme and #8F8F8F on the light one. */
+    border-top-width: 2px;
+    border-top-color: rgba(128, 128, 128, 0.75);
+}
+
+.os-section__header {
+    flex-direction: row;
+    align-items: center;
+}
+
+.os-section__title {
+    flex-grow: 1;
+    flex-shrink: 1;
+    /* Unity IAP's settings page titles its blocks at 16px (project-settings-title). */
+    font-size: 16px;
+    -unity-font-style: bold;
+    white-space: normal;
+}
+
+.os-section__description {
+    margin-top: 4px;
+}
+
+.os-section__content {
+    margin-top: 12px;
+}
+
+/* Setting: label column 200, control and its description on the right */
+
+.os-setting {
+    flex-direction: row;
+    margin-bottom: 14px;
+}
+
+.os-setting__label {
+    width: 200px;
+    min-width: 200px;
+    padding-top: 2px;
+    padding-right: 8px;
+    -unity-font-style: bold;
+    white-space: normal;
+}
+
+.os-setting__body {
+    flex-grow: 1;
+    flex-shrink: 1;
+}
+
+/* Text fields take the column width; toggles and short choice fields keep their own size. */
+.os-setting__control {
+    margin-left: 0;
+    margin-right: 0;
+    max-width: 560px;
+}
+
+.os-setting__control.unity-toggle {
+    align-self: flex-start;
+}
+
+.os-setting__control.unity-enum-field,
+.os-setting__control.unity-popup-field {
+    align-self: flex-start;
+    min-width: 180px;
+}
+
+.os-setting__description {
+    margin-top: 3px;
+}
+
+.os-narrow .os-setting {
+    flex-direction: column;
+}
+
+.os-narrow .os-setting__label {
+    width: auto;
+    min-width: 0;
+    padding-top: 0;
+    margin-bottom: 3px;
+    -unity-font-style: bold;
+}
+
+/* Status line */
+
+.os-state {
+    flex-direction: row;
+    align-items: flex-start;
+    margin-top: 4px;
+}
+
+.os-state__icon {
+    width: 16px;
+    height: 16px;
+    min-width: 16px;
+    margin-right: 6px;
+    flex-shrink: 0;
+}
+
+.os-state__text {
+    flex-shrink: 1;
+    white-space: normal;
+    padding-top: 1px;
+}
+
+/* Button with its description */
+
+.os-action {
+    flex-direction: row;
+    align-items: center;
+    margin-top: 8px;
+}
+
+.os-action__description {
+    flex-grow: 1;
+    flex-shrink: 1;
+    margin-right: 12px;
+}
+
+.os-action__button {
+    flex-shrink: 0;
+    margin-left: auto;
+    margin-right: 0;
+    min-height: 22px;
+    padding-left: 12px;
+    padding-right: 12px;
+}
+
+.os-narrow .os-action {
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.os-narrow .os-action__description {
+    margin-right: 0;
+    margin-bottom: 4px;
+}
+
+.os-narrow .os-action__button {
+    align-self: flex-end;
+}
+
+.os-action--wide {
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.os-action--wide .os-action__description {
+    margin-right: 0;
+    margin-bottom: 4px;
+}
+
+.os-action--wide .os-action__button,
+.os-narrow .os-action--wide .os-action__button {
+    align-self: stretch;
+    margin-left: 0;
+    min-height: 24px;
+}
+
+/* Column legend */
+
+.os-legend {
+    margin-bottom: 10px;
+}
+
+.os-legend__row {
+    flex-direction: row;
+    margin-bottom: 4px;
+}
+
+.os-legend__name {
+    width: 160px;
+    min-width: 160px;
+    padding-right: 8px;
+    -unity-font-style: bold;
+    white-space: normal;
+}
+
+.os-legend__description {
+    flex-grow: 1;
+    flex-shrink: 1;
+}
+
+.os-narrow .os-legend__row {
+    flex-direction: column;
+}
+
+.os-narrow .os-legend__name {
+    width: auto;
+    min-width: 0;
+}
+
+/* Status card */
+
+.os-card {
+    margin-top: 14px;
+    padding: 10px 12px 12px 12px;
+    border-radius: 4px;
+    background-color: rgba(128, 128, 128, 0.12);
+    border-width: 1px;
+    border-color: rgba(128, 128, 128, 0.25);
+}
+
+.os-card__title {
+    font-size: 16px;
+    -unity-font-style: bold;
+}
+
+.os-card__description {
+    margin-top: 4px;
+    margin-bottom: 4px;
+}
+
+/* Badge */
+
+.os-badge {
+    padding: 2px 9px;
+    border-radius: 10px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    margin-left: 8px;
+}
+
+.os-badge--ok {
+    background-color: rgb(46, 125, 50);
+    color: rgb(255, 255, 255);
+}
+
+.os-badge--warning {
+    background-color: rgb(230, 170, 30);
+    color: rgb(20, 20, 20);
+}
+
+.os-badge--error {
+    background-color: rgb(198, 40, 40);
+    color: rgb(255, 255, 255);
+}
+
+/* Link */
+
+.os-link {
+    color: rgb(76, 141, 255);
+    cursor: link;
+    flex-shrink: 0;
+    margin-left: 12px;
+}
+
+.os-link:hover {
+    opacity: 0.75;
+}
+
+/* Product Catalog window: one box per product, rows of descriptions and payouts inside. */
+.os-catalog__box {
+    margin-top: 8px;
+    border-width: 1px;
+    border-color: rgba(128, 128, 128, 0.35);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+/* The shaded head: arrow, product ID, tags, and the remove button at the right end. */
+.os-catalog__head {
+    flex-direction: row;
+    align-items: flex-start;
+    padding: 6px 10px;
+    background-color: rgba(128, 128, 128, 0.18);
+}
+
+.os-catalog__opener {
+    flex-direction: row;
+    flex-grow: 1;
+    flex-shrink: 1;
+    align-items: flex-start;
+}
+
+.os-catalog__arrow {
+    width: 14px;
+    min-width: 14px;
+    padding-top: 2px;
+    font-size: 10px;
+}
+
+.os-catalog__head-value {
+    margin-right: 8px;
+    flex-grow: 1;
+    flex-shrink: 1;
+    padding-top: 2px;
+    -unity-font-style: bold;
+    white-space: normal;
+}
+
+.os-catalog__head-value--empty {
+    opacity: 0.6;
+}
+
+.os-catalog__tags {
+    flex-direction: row;
+    flex-wrap: wrap;
+    flex-shrink: 0;
+    padding-top: 1px;
+}
+
+.os-catalog__tags .os-tag {
+    margin-right: 6px;
+}
+
+.os-tag--problem {
+    background-color: rgba(230, 193, 90, 0.3);
+}
+
+.os-catalog__remove {
+    width: 22px;
+    height: 18px;
+    margin: 0 0 0 8px;
+    padding: 0;
+    flex-shrink: 0;
+}
+
+.os-catalog__body {
+    padding: 8px 10px 4px 10px;
+}
+
+.os-catalog__problems {
+    margin: 2px 0 4px 0;
+}
+
+.os-catalog__group {
+    margin-top: 8px;
+}
+
+.os-catalog__group > .unity-foldout__toggle .unity-toggle__text {
+    -unity-font-style: bold;
+}
+
+.os-catalog__group-description {
+    margin: 0 0 6px 0;
+}
+
+.os-catalog__row {
+    flex-direction: row;
+    align-items: center;
+}
+
+.os-catalog__row-remove {
+    width: 22px;
+    height: 18px;
+    margin: 0 0 0 4px;
+    padding: 0;
+}
+
+.os-narrow .os-catalog__row {
+    flex-wrap: wrap;
+}
+
+/* One description (Locale, Title, Description) or payout (Type, Subtype, Quantity, Data): one field per line with
+   aligned labels, like Unity IAP's catalog. */
+.os-catalog__overrides {
+    margin-bottom: 8px;
+    padding-left: 6px;
+    border-left-width: 2px;
+    border-left-color: rgba(128, 128, 128, 0.25);
+}
+
+/* A description or payout: a small card one step lighter than the product box, its head holding the locale or
+   payout type with the remove button or the Default tag. */
+.os-catalog__sub {
+    margin-bottom: 8px;
+    border-width: 1px;
+    border-color: rgba(128, 128, 128, 0.22);
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.os-catalog__sub-head {
+    padding: 3px 8px;
+    background-color: rgba(128, 128, 128, 0.09);
+}
+
+.os-catalog__sub-body {
+    padding: 4px 8px 6px 8px;
+}
+
+.os-catalog__sub-head .os-catalog__row-remove {
+    width: 18px;
+    height: 16px;
+    margin-left: 8px;
+    font-size: 11px;
+}
+
+.os-catalog__sub-tag {
+    margin: 0 0 0 8px;
+}
+
+.os-catalog__field {
+    flex-grow: 1;
+    flex-shrink: 1;
+    margin-left: 0;
+}
+
+.os-catalog__field > .unity-label {
+    min-width: 90px;
+    width: 90px;
+    -unity-font-style: bold;
+}
+
+.os-catalog__subheader {
+    margin: 4px 0 4px 0;
+    -unity-font-style: bold;
+}
+
+/* Dim hint inside an empty text field (AddPlaceholder). */
+.os-placeholder {
+    position: absolute;
+    left: 3px;
+    top: 1px;
+    opacity: 0.45;
+}
+
+/* Numbered steps, such as how to get a key (CreateSteps). */
+.os-steps {
+    margin: 2px 0 10px 0;
+}
+
+.os-steps__intro {
+    margin-bottom: 6px;
+}
+
+.os-steps__row {
+    flex-direction: row;
+    align-items: center;
+    margin: 4px 0 4px 4px;
+}
+
+.os-steps__row .os-link {
+    margin-left: 0;
+}
+
+.os-steps__number {
+    width: 18px;
+}
+
+.os-steps__text {
+    margin-right: 4px;
+}
+
+/* Small tag on a section title line (CreateTag). */
+.os-tag {
+    font-size: 11px;
+    padding: 1px 8px;
+    margin-right: 10px;
+    border-radius: 9px;
+    background-color: rgba(128, 128, 128, 0.2);
+    align-self: center;
+}
+
+.os-tag--accent {
+    background-color: rgba(58, 121, 187, 0.35);
+}
+
+/* Options side by side (CreateChoice). */
+.os-choice {
+    flex-direction: row;
+}
+
+.os-choice__item {
+    flex-grow: 1;
+    flex-basis: 0;
+    min-height: 30px;
+    margin: 0 6px 0 0;
+    font-size: 13px;
+}
+
+.os-choice__item--on {
+    border-width: 2px;
+    border-color: rgb(58, 121, 187);
+    background-color: rgba(58, 121, 187, 0.35);
+    -unity-font-style: bold;
+}
+
+/* A key with its button (KeyField): room before the next setting, so the button does not touch it. */
+.os-key {
+    margin-bottom: 22px;
+}
+
+/* A line under one setting, lined up with its control (e.g. why App License Checker is dimmed for Google Play). */
+.os-setting__notice {
+    margin: -8px 0 14px 200px;
+}
+
+.os-narrow .os-setting__notice {
+    margin-left: 0;
+}
+
+/* Editor Store window: one scenario per row, the radio and its tags on a line, the description below. */
+.os-scenario {
+    margin-bottom: 8px;
+}
+
+.os-scenario__line {
+    flex-direction: row;
+    align-items: center;
+}
+
+.os-scenario__radio {
+    margin-right: 8px;
+}
+
+.os-scenario__description {
+    margin-left: 22px;
+}
+
+/* Editor Store window: the promoted purchase product and its Send button on one line. */
+.os-promoted {
+    flex-direction: row;
+    align-items: center;
+}
+
+.os-promoted__field {
+    flex-grow: 1;
+    margin-right: 6px;
+}

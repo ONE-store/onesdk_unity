@@ -1,0 +1,41 @@
+{
+    "name": "OneStoreCorp.Sdk.Purchase.UnityIap.Tests",
+    "rootNamespace": "OneStoreCorp.Sdk.Purchase.UnityIap.Tests",
+    "references": [
+        "OneStoreCorp.Sdk.UnityIap.Core",
+        "OneStoreCorp.Sdk.UnityIap.Core.Editor",
+        "OneStoreCorp.Sdk.Purchase.UnityIap",
+        "OneStoreCorp.Sdk.Purchase.UnityIap.Editor",
+        "Unity.Purchasing",
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS",
+        "ONESTORE_UNITY_PURCHASING",
+        "!ONESDK_PRODUCT_CONFLICT"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.unity.purchasing",
+            "expression": "5.4.0",
+            "define": "ONESTORE_UNITY_PURCHASING"
+        },
+        {
+            "name": "com.onestorecorp.onesdk",
+            "expression": "0.0.0",
+            "define": "ONESDK_PRODUCT_CONFLICT"
+        }
+    ],
+    "noEngineReferences": false
+}

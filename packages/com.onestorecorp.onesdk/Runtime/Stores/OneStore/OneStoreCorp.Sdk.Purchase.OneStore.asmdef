@@ -1,0 +1,25 @@
+{
+    "name": "OneStoreCorp.Sdk.Purchase.OneStore",
+    "rootNamespace": "OneStoreCorp.Sdk.Purchase",
+    "references": [
+        "OneStoreCorp.Sdk"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "!ONESDK_STORE_GOOGLEPLAY",
+        "!ONESDK_PRODUCT_CONFLICT"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.onestorecorp.onesdk.unityiap",
+            "expression": "0.0.0",
+            "define": "ONESDK_PRODUCT_CONFLICT"
+        }
+    ],
+    "noEngineReferences": false
+}

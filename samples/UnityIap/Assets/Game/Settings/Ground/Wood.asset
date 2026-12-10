@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 83093fc63ac274e62a5fbfb28d9e5ed1, type: 3}
+  m_Name: Wood
+  m_EditorClassIdentifier: Sample.Game::Sample.Game.Runner.GroundMaterialSet
+  label: Wood
+  wide: {fileID: 21300000, guid: c239f541dff194c749cc8a4a6596374c, type: 3}
+  small: {fileID: 21300000, guid: 1b8f218621b6d4a21a13a8c1b9c31a29, type: 3}
+  wideBroken: {fileID: 21300000, guid: 3aa26f384f5414e44b56a511b3a1f5d9, type: 3}
+  smallBroken: {fileID: 21300000, guid: 04932dedecc6943559598435c14d453a, type: 3}

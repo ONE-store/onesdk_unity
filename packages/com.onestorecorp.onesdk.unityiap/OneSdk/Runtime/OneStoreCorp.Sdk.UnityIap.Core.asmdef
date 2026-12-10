@@ -1,0 +1,22 @@
+{
+    "name": "OneStoreCorp.Sdk.UnityIap.Core",
+    "rootNamespace": "OneStoreCorp.Sdk",
+    "references": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "!ONESDK_PRODUCT_CONFLICT"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.onestorecorp.onesdk",
+            "expression": "0.0.0",
+            "define": "ONESDK_PRODUCT_CONFLICT"
+        }
+    ],
+    "noEngineReferences": false
+}

@@ -1,0 +1,13 @@
+# ONE store App License Checker - ProGuard/R8 keep rules (com.onestore.extern.licensing)
+# Registered automatically by the com.onestore.core build hook.
+-keep class com.onestore.extern.licensing.** { *; }
+-keep class com.onestore.extern.licensing.* { public *; }
+-keep class com.onestore.extern.licensing.*$* { public *; }
+-keep class com.onestore.extern.licensing.AppLicenseCheckerImpl {
+    public *;
+    <init>(java.lang.String);
+    private void initialize(android.content.Context, com.onestore.extern.licensing.LicenseCheckerListener);
+}
+-keep interface com.onestore.extern.licensing.LicenseCheckerListener { *; }
+-keep enum com.onestore.extern.licensing.*
+-keep enum com.onestore.extern.licensing.*$*

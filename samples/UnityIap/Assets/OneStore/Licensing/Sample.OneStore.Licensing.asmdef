@@ -1,0 +1,16 @@
+{
+    "name": "Sample.OneStore.Licensing",
+    "rootNamespace": "Sample.OneStore.Licensing",
+    "references": [
+        "OneStoreCorp.Sdk.UnityIap.Core"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

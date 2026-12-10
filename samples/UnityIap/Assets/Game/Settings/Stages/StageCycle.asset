@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 174df35eeb7e64380bf894d986858ddf, type: 3}
+  m_Name: StageCycle
+  m_EditorClassIdentifier: Sample.Game::Sample.Game.Runner.StageCycle
+  stages:
+  - {fileID: 11400000, guid: 99f267969e7004f9cbe010da8f529d2d, type: 2}
+  - {fileID: 11400000, guid: e4deaaaee4e4c4d10b1e3c707a79a310, type: 2}
+  - {fileID: 11400000, guid: 904b22153f3bc4aa48f724bbe1e2b64f, type: 2}
+  - {fileID: 11400000, guid: 9ea65bd79545f4ab49984fedc00e4c06, type: 2}
+  - {fileID: 11400000, guid: aea3637162159473682934b1e1381ab2, type: 2}
+  metresPerStage: 600
+  blendMetres: 200
+  previewSpeedUp: 0
